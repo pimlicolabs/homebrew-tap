@@ -17,7 +17,7 @@ class Tend < Formula
     # The CLI also runs as an agent on hosts with a different libc.
     ENV["CGO_ENABLED"] = "0"
     system "go", "build", *std_go_args(ldflags: "-X main.version=v#{version}"), "./cmd/tend"
-    generate_completions_from_executable(bin/"tend", "completion")
+    generate_completions_from_executable(bin/"tend", shell_parameter_format: :cobra)
   end
 
   test do
