@@ -1,8 +1,8 @@
 class Tend < Formula
   desc "Manage Linux hosts and Macs with declarative HCL configuration"
   homepage "https://tendctl.dev/"
-  url "https://github.com/pimlicolabs/tendctl/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "7e9ac6986d102e2aa50fe47b30aeb647e62a7a367da3c5c087901deb7fac68c7"
+  url "https://github.com/pimlicolabs/tendctl/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "2c38ce49b6176aefaf2e5e4101c62ed6e009f2bc8a643dceef11aea0083fc376"
   license "MIT"
 
   depends_on "go" => :build
